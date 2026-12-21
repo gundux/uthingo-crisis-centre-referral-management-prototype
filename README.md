@@ -11,7 +11,7 @@ An academic IT Business Systems project exploring a digital client intake, refer
 
 Uthingo Crisis Centre is a non-profit organisation in Durban that provides crisis intervention, psychosocial first aid, emergency accommodation and social work services to people affected by gender-based violence, domestic abuse and community trauma.
 
-This project was completed as the Work Integrated Learning (WIL3) project for the **Bachelor of Information Technology (Business Systems)** at IIE Rosebank College, Durban. It was delivered by **Bright Tech**, a six-member student team, and covers analysis of the centre's client intake, referral and follow-up process, a set of prioritised requirements, a recommended solution, and a working web prototype that demonstrates the proposed approach with fictional data.
+This project was completed as the Work Integrated Learning (WIL3) project for the **Bachelor of Information Technology (Business Systems)** at IIE Rosebank International, Durban. It was delivered by **Bright Tech**, a six-member student team, and covers analysis of the centre's client intake, referral and follow-up process, a set of prioritised requirements, a recommended solution, and a working web prototype that demonstrates the proposed approach with fictional data.
 
 ## 2. Objectives
 
